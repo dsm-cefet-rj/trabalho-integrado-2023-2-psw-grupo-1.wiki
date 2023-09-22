@@ -19,3 +19,6 @@ Dado que se trata de um software, a avaliação de qualidade será realizada por
 # Fluxograma
 
 ![image](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-psw-grupo-1/assets/88565631/1c9b768e-0b18-43bd-80bd-07a969daa910)
+
+# A Fazer:
+## Consertar o plano de custos: incluir gastos da gerência e deixar o documento mais claro
