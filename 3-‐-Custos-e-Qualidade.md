@@ -7,7 +7,7 @@
 * Banco de dados (MongoDB).
 * Ambiente de desenvolvimento de software (Visual Studio Code).
 
-# Papel da gerência utilizando testes exploratórios
+## Papel da Gerência
 
 Dado que se trata de um software, a avaliação de qualidade será realizada por meio de testes exploratórios. Cada gerente supervisionará um desenvolvedor, que por sua vez será responsável por uma das entidades no projeto.
 
@@ -20,7 +20,7 @@ Dado que se trata de um software, a avaliação de qualidade será realizada por
 
 ![image](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-psw-grupo-1/assets/88565631/1c9b768e-0b18-43bd-80bd-07a969daa910)
 
-# (Miguel) Consertar o plano de custos abaixo: incluir gastos da gerência, alterar % de emergência e deixar o documento mais claro
+# (Miguel) Consertar o plano de custos abaixo: incluir gastos da gerência, diminuir % de reserva emergencial e doutros
 
 # Plano de Custos
 
@@ -36,9 +36,6 @@ Dado que se trata de um software, a avaliação de qualidade será realizada por
 * Salários: R$ 2.000 x 4 = R% 8.000 / mês
 * Reserva +10% = R$ 2000
 * Total = R$ 20120
-
-## Contas de controle
-* R$ 0
 
 ## Linha de base de custos
 * R$ 10.000 custo único + R$ 8120 por mês + R$ 8450 custos anuais
