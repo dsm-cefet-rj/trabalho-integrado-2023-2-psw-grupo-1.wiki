@@ -1,4 +1,4 @@
-# ** Termo de Abertura do Projeto | Grupo 1**
+# **Termo de Abertura do Projeto | Grupo 1**
 
 ## 1 - Escopo Macro do Projeto
 
