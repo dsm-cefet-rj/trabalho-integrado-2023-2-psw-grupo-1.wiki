@@ -20,7 +20,7 @@ Dado que se trata de um software, a avaliação de qualidade será realizada por
 
 ![image](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-psw-grupo-1/assets/88565631/1c9b768e-0b18-43bd-80bd-07a969daa910)
 
-# (Miguel) Consertar o plano de custos abaixo: incluir gastos da gerência, diminuir % de reserva emergencial e doutros
+# (Miguel) Consertar o plano de custos abaixo: incluir gastos da gerência, diminuir % de reserva emergencial e outros
 
 # Plano de Custos
 
