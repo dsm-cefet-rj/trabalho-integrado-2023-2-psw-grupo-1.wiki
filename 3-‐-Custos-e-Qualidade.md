@@ -1,6 +1,6 @@
 # Plano de Qualidade
 
-## Recursos Utilizados:
+## Recursos Utilizados
 * Plataforma de acompanhamento de progresso de software (GitHub).
 * Ferramentas de comunicação (WhatsApp e Microsoft Teams).
 * Sistema de gerenciamento de atividades do projeto (ProjectLibre).
