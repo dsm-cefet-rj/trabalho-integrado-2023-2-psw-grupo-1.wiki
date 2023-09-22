@@ -15,7 +15,7 @@ Aumentar a demanda e capacidade operacional da pizzaria.
 * Equipe de Marketing
 * Equipe de gestão e funcionários
 
-# **3 – Business Case**
+# **3 - Business Case**
 
 A pizzaria Brasa&Queijo, localizada no bairro da Tijuca, está enfrentando o desafio de lidar com o aumento da demanda enquanto ainda mantém o controle manual sobre os pedidos. Como parte de uma estratégia para fidelizar a clientela e aprimorar a eficiência organizacional, surge a proposta de implementar um sistema de pedidos e acompanhamento online. Através desta solução, os clientes teriam a comodidade de realizar todo o processo de pedido por meio de uma aplicação, substituindo o método anterior que envolvia ligações telefônicas.
 
