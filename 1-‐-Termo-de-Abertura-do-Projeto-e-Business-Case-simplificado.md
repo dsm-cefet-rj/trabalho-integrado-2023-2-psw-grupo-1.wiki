@@ -48,8 +48,6 @@ Demandar um custo maior do que o esperado.
 
 # **5 - Critérios de Aceitação e Término do Projeto**
 
-## **Critérios de aceitação**
-
 * Desenvolvimento de todas as interfaces planejadas.
 * Ter um cardápio introduzido.
 * Conseguir gerir os pedidos.
