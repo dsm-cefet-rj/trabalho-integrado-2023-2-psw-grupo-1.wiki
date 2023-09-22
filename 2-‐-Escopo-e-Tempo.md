@@ -1,4 +1,4 @@
-# Consertar o cronograma: inserir mais detalhes e consertar indentação (Eduardo)
+# (Eduardo) Consertar o cronograma: inserir mais detalhes e consertar indentação
 
 # EAP
 
