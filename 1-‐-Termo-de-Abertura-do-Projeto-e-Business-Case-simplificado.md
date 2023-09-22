@@ -46,9 +46,8 @@ Demandar um custo maior do que o esperado.
 
 # **4 - Cronograma de Marcos**
 
-03/10/22 - Entrega do Front-End.
-
-12/12/22 - Entrega do produto final (Front-End e Back-End).
+* 03/10/22 - Entrega do Front-End.
+* 12/12/22 - Entrega do produto final (Front-End e Back-End).
 
 # **5 - Critérios de Aceitação e Término do Projeto**
 
@@ -85,7 +84,7 @@ Se algum integrante decidir sair durante a realização do projeto, existe a pos
 * MongoDB
 
 # **8 - Descrição do Escopo do Projeto**
-O projeto da tem como objetivo criar um site para facilitar o delivery de uma  pizzaria e será realizado no período de  08 de Agosto de 2023 até 12 de Dezembro do mesmo ano.Teremos alocados para esse projeto um grupo de quatro pessoas com o papel de gerenciar esse projeto e quatro desenvolvedores. Será necessário para a entrega:
+O projeto da tem como objetivo criar um site para facilitar o delivery de uma  pizzaria e será realizado no período de  08 de Agosto de 2023 até 12 de Dezembro do mesmo ano. Teremos alocados para esse projeto um grupo de quatro pessoas com o papel de gerenciar esse projeto e quatro desenvolvedores. Será necessário para a entrega:
 
 * Fazer o mapeamento de requisitos para a aplicação
 * Desenvolver as entidades no front-end
