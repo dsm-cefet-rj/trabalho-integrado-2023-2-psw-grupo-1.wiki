@@ -1,5 +1,3 @@
-# **Termo de Abertura do Projeto | Grupo 1**
-
 ## 1 - Escopo Macro do Projeto
 
 Garantir um domínio que atenda à demanda dos pedidos ao mesmo tempo em que mantém o controle manual.
