@@ -35,13 +35,13 @@ Dado que se trata de um software, a avaliação de qualidade será realizada por
 * Salários: R$ 8.000
 * Total = R$ 26120
 
-# Custos de Gerência
+## Custos de Gerência
 * R$ R$ 24.000
 
-# Reserva de Contingência
+## Reserva de Contingência
 * R$5.092
 
-# Linha de Base
+## Linha de Base
 * R$ 64.262
 
 ## Reserva gerencial
