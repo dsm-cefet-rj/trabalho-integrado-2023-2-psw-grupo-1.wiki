@@ -24,15 +24,16 @@ Dado que se trata de um software, a avaliação de qualidade será realizada por
 # Plano de Custos
 
 ## Custos das atividades
-* Domínio do site - R$ 50
-* Servidor - R$ 8400
+* business case - R$160
+* Especificação de requisitos - R$ 160
+* Avalição de viabilidade do projeto - R$ 240
 * Recursos auxiliares - R$ 600
-* Total - R$ 9050
+* Total - R$ 600
 
 ## Custo de pacotes de trabalho
 * Mão de obra: R$18.000
 * Internet: R$ 120
-* Salários: R$ 8.000
+* Salários: R$ 10.000
 * Total = R$ 26120
 
 ## Custos de Gerência
@@ -48,4 +49,4 @@ Dado que se trata de um software, a avaliação de qualidade será realizada por
 * 5% - R$3.213
 
 ## Custo Total
-* R$ 67.475
+* R$ 61.585
