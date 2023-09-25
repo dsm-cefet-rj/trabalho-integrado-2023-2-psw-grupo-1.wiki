@@ -20,28 +20,31 @@ Dado que se trata de um software, a avaliação de qualidade será realizada por
 
 ![image](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-psw-grupo-1/assets/88565631/1c9b768e-0b18-43bd-80bd-07a969daa910)
 
-# (Miguel) Consertar o plano de custos abaixo: incluir gastos da gerência, diminuir % de reserva emergencial e outros
 
 # Plano de Custos
 
-## Custos do site
-* Domínio do site - R$ 50 /ano
-* Servidor - R$ 8400 /ano
-* Reserva +20% - R$ 845
-* Total - R$ 9295
+## Custos das atividades
+* Domínio do site - R$ 50
+* Servidor - R$ 8400
+* Recursos auxiliares - R$ 600
+* Total - R$ 9050
 
 ## Custo de pacotes de trabalho
-* Mão de obra: R$ 2.500 x 4 = R0.000
-* Internet: R$ 120/ mês
-* Salários: R$ 2.000 x 4 = R% 8.000 / mês
-* Reserva +10% = R$ 2000
-* Total = R$ 20120
+* Mão de obra: R$18.000
+* Internet: R$ 120
+* Salários: R$ 8.000
+* Total = R$ 26120
 
-## Linha de base de custos
-* R$ 10.000 custo único + R$ 8120 por mês + R$ 8450 custos anuais
+# Custos de Gerência
+* R$ R$ 24.000
+
+# Reserva de Contingência
+* R$5.092
+
+# Linha de Base
+* R$ 64.262
 
 ## Reserva gerencial
-* +15%: R$ 1.500 + R$ 2845 de custos conhecidos + R$ 1.500 de custos conhecidos
+* 5% - R$3.213
 
-## Orçamento
-* R$: 32.415
+Custo Total: R$ 67.475
