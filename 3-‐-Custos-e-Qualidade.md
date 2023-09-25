@@ -24,8 +24,8 @@ Dado que se trata de um software, a avaliação de qualidade será realizada por
 # Plano de Custos
 
 ## Custos das atividades
-* business case - R$160
-* Especificação de requisitos - R$ 160
+* Business Case - R$160
+* Especificação de Requisitos - R$ 160
 * Avalição de viabilidade do projeto - R$ 240
 * Recursos auxiliares - R$ 600
 * Total - R$ 600
