@@ -47,4 +47,5 @@ Dado que se trata de um software, a avaliação de qualidade será realizada por
 ## Reserva gerencial
 * 5% - R$3.213
 
-Custo Total: R$ 67.475
+## Custo Total
+* R$ 67.475
