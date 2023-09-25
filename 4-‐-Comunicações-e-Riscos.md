@@ -1,5 +1,7 @@
 # (?) Planilha de riscos com probabilidade e impacto
-# (?) Planos de mitigação para os principais riscos do projeto
+# Análise e Planos de mitigação para os principais riscos do projeto
+
+![Image of Project Communication](https://ibb.co/svkJbVg)
 
 
 # Plano de comunicação do projeto
