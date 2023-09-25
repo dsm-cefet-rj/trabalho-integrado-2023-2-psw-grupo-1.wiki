@@ -1,5 +1,6 @@
 # Planilha de riscos com probabilidade e impacto
 ![Probabilidade](https://a.imagem.app/o3yzEJ.png)
+![Riscos](https://imagem.app/image/o3yq02)
 
 # Análise e Planos de mitigação para os principais riscos do projeto
 
