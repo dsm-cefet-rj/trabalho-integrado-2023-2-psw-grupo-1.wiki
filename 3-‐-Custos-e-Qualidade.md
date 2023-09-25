@@ -28,13 +28,13 @@ Dado que se trata de um software, a avaliação de qualidade será realizada por
 * Especificação de Requisitos - R$ 160
 * Avalição de viabilidade do projeto - R$ 240
 * Recursos auxiliares - R$ 600
-* Total - R$ 600
+* Total - R$ 1.160
 
 ## Custo de pacotes de trabalho
 * Mão de obra: R$18.000
 * Internet: R$ 120
 * Salários: R$ 10.000
-* Total = R$ 26120
+* Total = R$ 28.120
 
 ## Custos de Gerência
 * R$ R$ 24.000
@@ -43,7 +43,7 @@ Dado que se trata de um software, a avaliação de qualidade será realizada por
 * R$5.092
 
 ## Linha de Base
-* R$ 64.262
+* R$ 58.372
 
 ## Reserva gerencial
 * 5% - R$3.213
