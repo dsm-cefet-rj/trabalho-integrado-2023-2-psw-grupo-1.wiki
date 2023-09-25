@@ -5,3 +5,10 @@
 # Plano de comunicação do projeto
 
 ![Image of Project Communication](https://a.imagem.app/o3EoX1.png)
+
+
+### Meios Utilizados:
+* Presencial
+* Whatsapp
+* GitHub
+* Microsoft Teams
