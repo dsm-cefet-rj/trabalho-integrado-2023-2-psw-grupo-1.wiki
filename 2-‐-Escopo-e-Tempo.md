@@ -1,4 +1,9 @@
-# (Eduardo) Consertar o cronograma: inserir mais detalhes e consertar indentação
+# Cronograma
+![image](https://github.com/EduardoFLF/Aulas_BCC1/blob/main/Grupo%201%20-%20Projeto%20Site%20Pizzaria-Parte1.jpg)
+
+![image](https://github.com/EduardoFLF/Aulas_BCC1/blob/main/Grupo%201%20-%20Projeto%20Site%20Pizzaria-Parte2.jpg)
+
+![image](https://github.com/EduardoFLF/Aulas_BCC1/blob/main/Grupo%201%20-%20Projeto%20Site%20Pizzaria-Parte3.jpg)
 
 # EAP
 
