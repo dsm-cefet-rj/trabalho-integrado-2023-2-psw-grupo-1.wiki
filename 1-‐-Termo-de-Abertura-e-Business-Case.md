@@ -25,7 +25,7 @@ Com esse novo sistema, a Brasa&Queijo busca elevar a fidelização dos clientes,
 
 ## **Valor Presente Líquido, Período de Retorno e Índice Custo Benefício**
 
-![image](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-psw-grupo-1/assets/88565631/13380671-08a4-4aa2-aaa5-73cd21ae802d)
+![image](https://github.com/Luiz-Souza0/i-am-number-four/blob/main/Captura%20de%20tela%20de%202023-09-25%2019-41-07.png)
 
 ## **Benefícios**
 
