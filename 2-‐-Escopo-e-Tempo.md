@@ -1,5 +1,5 @@
 # Cronograma
-![url](https://github.com/EduardoFLF/Aulas_BCC1/blob/main/Grupo%201%20-%20Projeto%20Site%20Pizzaria.pdf)
+![link](https://github.com/EduardoFLF/Aulas_BCC1/blob/main/Grupo%201%20-%20Projeto%20Site%20Pizzaria.pdf)
 
 ![image](https://github.com/EduardoFLF/Aulas_BCC1/blob/main/Grupo%201%20-%20Projeto%20Site%20Pizzaria-Parte1.jpg)
 
