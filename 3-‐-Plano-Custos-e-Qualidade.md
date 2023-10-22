@@ -37,7 +37,7 @@ Dado que se trata de um software, a avaliação de qualidade será realizada por
 * Total = R$ 28.120
 
 ## Custos de Gerência
-* R$ R$ 24.000
+* R$ 24.000
 
 ## Reserva de Contingência
 * R$5.092
