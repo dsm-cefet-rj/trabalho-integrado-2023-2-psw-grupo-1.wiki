@@ -1,3 +1,1 @@
-# Status Report
-
-# Cálculo de Valor Agregado e Índices de Desempenho
+# Status Report com Cálculo de Valor Agregado e Índices de Desempenho
