@@ -1,1 +1,0 @@
-# Status Report com Cálculo de Valor Agregado e Índices de Desempenho
