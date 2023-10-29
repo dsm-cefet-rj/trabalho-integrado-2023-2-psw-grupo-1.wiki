@@ -1,10 +1,10 @@
 # Planilha de riscos com probabilidade e impacto
 ![Probabilidade](https://a.imagem.app/oizkce.jpeg)
-![Riscos](https://a.imagem.app/o3yq02.png)
+![Riscos](https://drive.google.com/file/d/1SIWHK-EhGd_Hid2Fyqdopc-VISF4wcQ4/view?usp=drive_link)
 
 # Análise e Planos de mitigação para os principais riscos do projeto
 
-![mitigação](https://a.imagem.app/o3yBhY.png)
+![mitigação](https://drive.google.com/file/d/1amDS4LAaep_y8NRPzJO-5_lThkHQBEYk/view?usp=drive_link)
 
 
 # Plano de comunicação do projeto
