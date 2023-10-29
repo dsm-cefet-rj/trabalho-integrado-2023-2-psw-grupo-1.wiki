@@ -24,4 +24,3 @@ Reunião para discutir a respeito de prazos e controle de desempenho do projeto.
 Sem reunião.
 ## 29/10
 Reunião para realizar testes no software. Combinada via whatsapp e realizada via teams.
-#
