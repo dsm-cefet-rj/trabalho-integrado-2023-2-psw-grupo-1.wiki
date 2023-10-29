@@ -1,10 +1,10 @@
 # Planilha de riscos com probabilidade e impacto
-![Probabilidade](https://drive.google.com/file/d/1SIWHK-EhGd_Hid2Fyqdopc-VISF4wcQ4/view?usp=drive_link)
-![Riscos](https://drive.google.com/file/d/1SIWHK-EhGd_Hid2Fyqdopc-VISF4wcQ4/view?usp=drive_link)
+![Probabilidade](https://github.com/Luiz-Souza0/i-am-number-four/blob/main/analise.png)
+![Riscos](https://a.imagem.app/o3yq02.png)
 
 # Análise e Planos de mitigação para os principais riscos do projeto
 
-![mitigação](https://drive.google.com/file/d/1amDS4LAaep_y8NRPzJO-5_lThkHQBEYk/view?usp=drive_link)
+![mitigação](https://github.com/Luiz-Souza0/i-am-number-four/blob/main/mitiga%C3%A7%C3%A3o.png)
 
 
 # Plano de comunicação do projeto
