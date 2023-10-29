@@ -14,5 +14,6 @@ Reunião para realizar testes no software. Todas as funcionalidades de front-end
 Reunião para discutir a respeito de prazos e controle de desempenho do projeto. Foi definido que os prazos continuarão os mesmos, e que a equipe encaixará tudo no prazo certo. Combinada via whatsapp e realizada via teams.
 ## 16/10
 Sem reunião.
-
+## 29/10
+Reunião para realizar testes no software. Combinada via whatsapp e realizada via teams.
 #
