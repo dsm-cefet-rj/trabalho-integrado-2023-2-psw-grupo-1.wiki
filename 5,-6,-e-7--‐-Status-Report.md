@@ -4,7 +4,7 @@ Verifique a planilha [aqui](https://docs.google.com/spreadsheets/d/1r821WqstzZpy
 Não houveram solicitações de mudanças.
 
 # Status Report de Qualidade
-Foram utilizados quase todos os recursos, com 100% de eficácia, como planejado. O único não utilizado até o momento foi o software MongoDB, visto que a etapa de backend ainda não foi iniciada. Reuniões foram feitas via Teams, WhatsApp, e teve a adição do software de chamadas Discord. Os testes de entidades foram feitos com cada uma delas e seus respectivos gerentes. Com esse report sendo feito no dia 16/10, até o momento, foi feito apenas as avaliações em cima do Front-end, que passou no teste de qualidade do projeto.
+
 
 # Status Report de Comunicação
 Como previamente citado, as comunicações foram feitas por WhatsApp e Discord principalmente. Até a data deste report, foram realizadas reuniões de controle de desempenho e de qualidade.
