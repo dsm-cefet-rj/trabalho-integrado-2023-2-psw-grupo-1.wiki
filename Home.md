@@ -17,6 +17,6 @@ A plataforma permitirá que seus clientes saibam de forma eficaz sobre o marketi
 
 * Larissa Coelho
 * Miguel
-* Eduardo
-* Luiz
+* Eduardo Freitas
+* Luiz Souza
 * Rafael
