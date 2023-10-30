@@ -9,6 +9,6 @@
 
 # Planos de Mitigação de Riscos
 
-Utilizou-se um conjunto de estratégias visando identificar possíveis ameaças e riscos a nível de processo e operacional. Buscando a melhor tomada de decisão que minimize futuros problemas que impactem nas operações do negócio.
+Utilizou-se um conjunto de estratégias visando identificar possíveis ameaças e riscos a nível de processo e operacional. Buscando a melhor tomada de decisão, minimizando futuros problemas que impactem nas operações do negócio.
 
 ![mitigação](https://github.com/Luiz-Souza0/i-am-number-four/blob/main/mitiga%C3%A7%C3%A3o.png)
