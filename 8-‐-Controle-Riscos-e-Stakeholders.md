@@ -7,6 +7,6 @@
 
 
 
-# Planos de Mitigação de Riscos (Rafael)
+# Planos de Mitigação de Riscos
 
 ![mitigação](https://github.com/Luiz-Souza0/i-am-number-four/blob/main/mitiga%C3%A7%C3%A3o.png)
