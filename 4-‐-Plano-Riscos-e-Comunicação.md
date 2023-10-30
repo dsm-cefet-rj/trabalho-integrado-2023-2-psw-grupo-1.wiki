@@ -9,7 +9,7 @@
 
 # Plano de comunicação do projeto
 
-![Image of Project Communication](https://a.imagem.app/o3EoX1.png)
+![Image of Project Communication](https://github.com/Luiz-Souza0/i-am-number-four/blob/main/comunica%C3%A7%C3%A3o.png)
 
 
 ### Meios Utilizados
