@@ -1,5 +1,5 @@
 # Matriz de Engajamento das Partes Interessadas
-![image](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-psw-grupo-1/assets/88565631/e1bc15f4-d4e4-400c-989f-ddf9c89bce35)
+![image](https://github.com/Luiz-Souza0/i-am-number-four/blob/main/Monitoramento%20de%20partes%20interessadas.png?raw=true)
 
 # Áreas de Risco
 ![analise de riscos](https://github.com/Luiz-Souza0/i-am-number-four/blob/main/analise.png)
@@ -11,4 +11,5 @@
 
 Utilizou-se um conjunto de estratégias visando identificar possíveis ameaças e riscos a nível de processo e operacional. Buscando a melhor tomada de decisão, minimizando futuros problemas que impactem nas operações do negócio.
 
-![mitigação](https://github.com/Luiz-Souza0/i-am-number-four/blob/main/mitiga%C3%A7%C3%A3o.png)
+![mitigação1](https://github.com/Luiz-Souza0/i-am-number-four/blob/main/riscos1.png?raw=true)
+![mitigação2](https://github.com/Luiz-Souza0/i-am-number-four/blob/main/riscos2.png?raw=true)
