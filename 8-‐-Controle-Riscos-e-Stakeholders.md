@@ -2,7 +2,10 @@
 ![image](https://github.com/Luiz-Souza0/i-am-number-four/blob/main/Monitoramento%20de%20partes%20interessadas.png?raw=true)
 
 # Áreas de Risco
-![analise de riscos](https://github.com/Luiz-Souza0/i-am-number-four/blob/main/analise.png)
+
+Análise Quantitativa de Riscos
+
+https://github.com/RafaelRcruz/GerenciaGrupo10/blob/main/An%C3%A1lise%20Quantitativa%20de%20Riscos%202.pdf
 ![Riscos](https://a.imagem.app/o3yq02.png)
 
 
