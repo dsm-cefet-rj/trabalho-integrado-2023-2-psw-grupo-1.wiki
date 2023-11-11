@@ -5,7 +5,7 @@
 
 Análise Quantitativa de Riscos
 
-https://github.com/RafaelRcruz/GerenciaGrupo10/blob/main/An%C3%A1lise%20Quantitativa%20de%20Riscos%202.pdf
+![Análise Quantitativa de Riscos](https://github.com/RafaelRcruz/GerenciaGrupo10/blob/main/An%C3%A1lise%20Quantitativa%20de%20Riscos%202.pdf)
 ![Riscos](https://a.imagem.app/o3yq02.png)
 
 
