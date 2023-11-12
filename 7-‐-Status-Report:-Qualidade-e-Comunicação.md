@@ -1,3 +1,4 @@
+**Atualizado em: 12/11/2023**
 # Status Report de Qualidade
 Após análise do projeto, identificamos pontos positivos e pontos de melhoria:
 ## Pontos Positivos
