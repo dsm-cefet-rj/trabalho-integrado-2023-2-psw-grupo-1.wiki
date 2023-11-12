@@ -5,7 +5,7 @@
 
 Análise Quantitativa de Riscos
 
-![image](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-psw-grupo-1/assets/145867544/f37bce83-a71d-45c5-97a3-90f4a3f07da5)
+![image](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-psw-grupo-1/assets/145867544/8773aeda-026b-4784-9872-16d7b40394d9)
 
 
 
