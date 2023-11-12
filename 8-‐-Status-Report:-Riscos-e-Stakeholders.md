@@ -1,3 +1,4 @@
+**Atualizado em: 12/11/2023**
 # Matriz de Engajamento das Partes Interessadas
 ![image](https://github.com/Luiz-Souza0/i-am-number-four/blob/main/Monitoramento%20de%20partes%20interessadas.png?raw=true)
 
