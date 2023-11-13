@@ -13,7 +13,7 @@ A plataforma permitirá que seus clientes saibam de forma eficaz sobre o marketi
 ## Time Gerência
 
 * Larissa Coelho
-* Miguel
+* Miguel Ângelo
 * Eduardo Freitas
 * Luiz Souza
-* Rafael
+* Rafael Cruz
