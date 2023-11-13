@@ -31,4 +31,4 @@ Sem reunião.
 
 ## 12/11
 Reunião para realizar testes no software. Combinada via WhatsApp e realizada via Teams.
-![image](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-psw-grupo-1/assets/88565631/0aa869b4-09e2-4df3-a056-498b8b80ae3a)
+![image](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-psw-grupo-1/assets/88565631/ec08671f-58d2-4180-a979-fb5893611654)
