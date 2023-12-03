@@ -36,7 +36,7 @@ Reunião para realizar testes no software e atualização do status report. Comb
 Reunião para encerramento do projeto e teste finais. Combinada via WhatsApp e realizada via Teams.
 
 # Matriz de Engajamento das Partes Interessadas
-![image](https://github.com/Luiz-Souza0/i-am-number-four/blob/main/Monitoramento%20de%20partes%20interessadas.png?raw=true)
+![image](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-psw-grupo-1/assets/88565631/f8a2e8d5-1505-4b6d-9af6-188565f8acb3)
 
 # Áreas de Risco
 
