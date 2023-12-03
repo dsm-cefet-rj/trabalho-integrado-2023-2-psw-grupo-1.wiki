@@ -11,11 +11,11 @@ Verifique o relatório [aqui](https://docs.google.com/document/d/1avK4iU9P6BgGlY
 # Status Report de Qualidade
 Após análise do projeto, identificamos pontos positivos e pontos de melhoria:
 ## Pontos Positivos
-- Frontend está finalizado.
+- Frontend está majoritariamente finalizado.
 ## Pontos de Melhoria
 - Ao inserir ou retirar as pizzas do pedido o valor não está mudando. Não está criando mais de um pedido por usuário. Precisa ser revisto! 
 - Não foi possível adicionar ou remover novos produtos (pizzas).
-- Backend está atrasado
+- Backend está atrasado.
 
 # Status Report de Comunicação
 Como previamente citado, as comunicações foram feitas por WhatsApp e Discord principalmente. Até a data deste report, foram realizadas reuniões de controle de desempenho, qualidade e riscos.
