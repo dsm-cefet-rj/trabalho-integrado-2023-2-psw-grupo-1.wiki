@@ -1,4 +1,4 @@
-**Atualizado em: 03/12/2023**
+**Atualizado em: 03/12/2023 | Projeto abortado**
 
 # Status Report de Validação de Escopo e Índices
 Verifique a planilha [aqui](https://docs.google.com/spreadsheets/d/1r821WqstzZpyUIS2elQ3EXCLQLSYSYkcGIpe6bZjB2o/edit?usp=sharing).
