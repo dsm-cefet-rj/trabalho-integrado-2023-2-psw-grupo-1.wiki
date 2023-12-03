@@ -34,6 +34,7 @@ Reunião para realizar testes no software e atualização do status report. Comb
 ![image](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-psw-grupo-1/assets/88565631/ec08671f-58d2-4180-a979-fb5893611654)
 ## 03/12
 Reunião para encerramento do projeto e teste finais. Combinada via WhatsApp e realizada via Teams.
+![image](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-psw-grupo-1/assets/88565631/5c9e7a02-feb2-4bed-919a-4b9be1304cb8)
 
 # Matriz de Engajamento das Partes Interessadas
 ![image](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-psw-grupo-1/assets/88565631/f8a2e8d5-1505-4b6d-9af6-188565f8acb3)
