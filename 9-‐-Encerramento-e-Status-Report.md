@@ -51,5 +51,5 @@ Análise Quantitativa de Riscos
 
 Utilizou-se um conjunto de estratégias visando identificar possíveis ameaças e riscos a nível de processo e operacional. Buscando a melhor tomada de decisão, minimizando futuros problemas que impactem nas operações do negócio.
 
-![mitigação1](https://github.com/Luiz-Souza0/i-am-number-four/blob/main/riscos1.png?raw=true)
-![mitigação2](https://github.com/Luiz-Souza0/i-am-number-four/blob/main/riscos2.png?raw=true)
+![mitigação1](https://github.com/Luiz-Souza0/i-am-number-four/blob/main/risco1.png?raw=true)
+![mitigação2](https://github.com/Luiz-Souza0/i-am-number-four/blob/main/risco2.png?raw=true)
